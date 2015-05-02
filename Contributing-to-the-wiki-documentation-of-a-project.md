@@ -1,3 +1,4 @@
+### Contributing to the documentation of a repository
 Github doesn't support pull requests for wiki repositories. Hence it is not possible to use the traditional pull request mechanism for contributing to the documentation of a repo. Luckily, there is a workaround. The process is as follows:
 
 Let us call the Original Repo as OLDREP.
@@ -18,7 +19,7 @@ git remote add origin git://github.com/<YOUR_USERNAME>/[NAME_OF_NEWREP].git
 git push -u origin master
 ```
 **Step 5**: Once you are ready to get the changes reviewed, submit the Github link of your wiki repository to the owner of OLDREP.<br><br>
-**Step 6:** After reviewing the changes, the owner of OLDREP can merge the changes of follows:
+**Step 6:** After reviewing the changes, the owner of OLDREP can merge the changes as follows:
 ```
 git clone [OLDREP].wiki.git
 cd [OLDREP].wiki.git
@@ -26,3 +27,7 @@ git pull [NEWREP].wiki.git master
 git push origin master
 ```
 **NOTE** : This is only possible when the wiki changes are forked from latest wiki of OLDREP
+
+####References: 
+* [http://stackoverflow.com/questions/10642928/how-to-pull-request-a-wiki-page-on-github](http://stackoverflow.com/questions/10642928/how-to-pull-request-a-wiki-page-on-github)
+* [http://fusiongrokker.com/post/how-you-can-contribute-to-taffy-documentation](http://fusiongrokker.com/post/how-you-can-contribute-to-taffy-documentation)
